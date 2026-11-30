@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="RectanglePropoerties.vcxproj" />
+  <Project Path="RectanglePropoerties.vcxproj" Id="98a60e82-b899-4993-bd2c-9b045597d853" />
 </Solution>
