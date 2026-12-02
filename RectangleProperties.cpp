@@ -5,16 +5,9 @@ using namespace std;
 
 //This program asks for length and width and outputs the perimeter and area for the given dimensions
 
-//This function gets the length and width from the user, using reference variables
 void getLengthWidth(double& length, double& width);
-
-//This function receieves length and width and returns the calculation of perimeter using the arguments provided
 double calcPerimeter(double length, double width);
-
-//This function receieves length and width and returns the calculation of area using the arguments provided
 double calcArea(double length, double width);
-
-//This function recieves the perimeter and area and displays those values
 void displayProperties(double perimeter, double area);
 
 int main() {
@@ -76,6 +69,10 @@ void getLengthWidth(double& length, double& width) {
 
 	cout << "Enter the length and width of the rectangle: " << endl;
 	cin >> length >> width;
+	while (length <= 0 || width <= 0) {
+		cout << "Invalid dimensions. Enter length and width greater than 0." << endl;
+		cin >> length >> width;
+	}
 }
 
 double calcPerimeter(double length, double width) {
